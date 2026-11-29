@@ -8,4 +8,5 @@
 
 ## [Unreleased]
 
+- 首收四篇日志，自创始人主体仓 `quanttide-journal-of-founder` 的 `game/` 分区迁入：`qtgame-war/2026-10/2026-10-24.md` 与 `qtgame-war/2026-11/2026-11-06.md`（豫东战役战棋设计、作战命令三层链路），`default/2026-10/2026-10-25.md`（研发反馈方法）与 `default/2026-10/2026-10-26.md`（男生版奇迹暖暖构想）按未分类落 `default/`
 - 初始化：量潮游戏研发日志仓
